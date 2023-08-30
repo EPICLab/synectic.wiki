@@ -7,7 +7,7 @@ To install from pre-built releases, complete the following:
 <table>
   <tr>
     <th>OS</th>
-    <th>Format(s)</th>
+    <th width="350">Format(s)</th>
     <th>Screenshot</th>
   </tr>
   <tr>
@@ -18,11 +18,11 @@ To install from pre-built releases, complete the following:
   </tr>
   <tr>
     <td align="center">Linux</td>
-    <td>`deb` (Debian-based, e.g. Ubuntu), `rpm` (RedHat-based, e.g. Fedora)</td>
+    <td><code>deb</code> (Debian-based, e.g. Ubuntu),<br /><code>rpm</code> (RedHat-based, e.g. Fedora)</td>
     <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/e9583cbe-fb58-4df0-a5fc-d80e7de876db" width="500" /></td>
   </tr>
   <tr>
     <td align="center">Windows</td>
-    <td>`exe`, `nupkg` (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target)</td>
+    <td><code>exe</code>, <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target)</td>
     <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/e9583cbe-fb58-4df0-a5fc-d80e7de876db" width="500" /></td>
   </tr>
