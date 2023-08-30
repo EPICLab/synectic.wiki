@@ -17,7 +17,7 @@ To install from pre-built releases, complete the following:
   </tr>
   <tr>
     <td align="center">Linux</td>
-    <td><b>Format(s):</b> <code>deb</code> (Debian-based, e.g. Ubuntu), <code>rpm</code> (RedHat-based, e.g. Fedora)</td>
+    <td><p><b>Format(s):</b> <code>deb</code> (Debian-based, e.g. Ubuntu), <code>rpm</code> (RedHat-based, e.g. Fedora)</p><br /><p>⚠️ Depending on the Linux distribution, additional steps may need to be taken in order to install the Synectic package file. For example, on Ubuntu Linux you must right-click on the <code>deb</code> file and select <code>Open with Other Application</code> in order to switch from opening using the <i>Archive Manager</i> to opening using the <i>Software Install</i>.</a></p></td>
     <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/680e3293-c70b-4cb4-a475-f90bc12acef4" width="500" /></td>
   </tr>
   <tr>
