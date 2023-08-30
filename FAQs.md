@@ -1,3 +1,0 @@
-* [Troubleshooting Synectic Runtime Errors](https://github.com/EPICLab/synectic/wiki/Troubleshooting-Synectic-Runtime-Errors)
-* [MacOS: `"synectic" cannot be opened because the developer cannot be verified`](https://github.com/EPICLab/synectic/wiki/MacOS:-%22synectic%22-cannot-be-opened-because-the-developer-cannot-be-verified)
-* [`Error: Cannot find module ' home [username] .yarn releases yarn berry.cjs'`](https://github.com/EPICLab/synectic/wiki/Error:-Cannot-find-module-'-home-%5Busername%5D-.yarn-releases-yarn-berry.cjs')
