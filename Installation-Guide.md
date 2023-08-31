@@ -41,7 +41,7 @@ To resolve this issue, you will need to do the following:
     
 ![Screen Shot 2022-02-16 at 11 52 43 AM](https://user-images.githubusercontent.com/6432572/154344998-ee984e2e-a95c-483e-b9a8-bdd87442d08f.png) 
 
-* Synectic should now launch, and all subsequent launches should work without any additional warnings
+* Synectic should now launch, and all subsequent launches should work without any additional warnings.
 </details>
 
 <details>
