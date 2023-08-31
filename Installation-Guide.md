@@ -1,27 +1,88 @@
-Synectic is provided in pre-built releases available for MacOS, Linux, and Windows. However, if you wish to build Synectic from the source code, please follow the instructions in the **Install** section of the [README](https://github.com/EPICLab/synectic#install).
+Synectic can be installed from pre-built releases for:
 
-To install from pre-built releases, complete the following:
+<details>
+<summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/apple.svg" width="16" height="16"> MacOS</summary>
 
-1. Downloads the latest release for your system from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
-2. Execute the system-specific installer, shown in screenshots below, and launch the application:
-<table>
-  <tr>
-    <th>OS</th>
-    <th width="350">Details</th>
-    <th>Screenshot</th>
-  </tr>
-  <tr>
-    <td align="center">MacOS</td>
-    <td><p><b>Format(s):</b> <code>dmg</code>, <code>zip</code></p><br /><p>⚠️ MacOS prevents direct installations for unsigned software, to install please follow the additional steps described in <a href="https://github.com/EPICLab/synectic/wiki/MacOS:-%22synectic%22-cannot-be-opened-because-the-developer-cannot-be-verified">MacOS: "synectic" cannot be opened because the developer cannot be verified</a></p></td>
-    <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/c8cf9d6a-f558-4967-9f7a-3aac58d61cd2" width="500" /></td>
-  </tr>
-  <tr>
-    <td align="center">Linux</td>
-    <td><p><b>Format(s):</b> <code>deb</code> (Debian-based, e.g. Ubuntu), <code>rpm</code> (RedHat-based, e.g. Fedora)</p><br /><p>⚠️ Depending on the Linux distribution, additional steps may need to be taken in order to install the Synectic package file. For example, on Ubuntu Linux you must right-click on the <code>deb</code> file and select <code>Open with Other Application</code> in order to switch from opening using the <i>Archive Manager</i> to opening using the <i>Software Install</i>.</a></p></td>
-    <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/680e3293-c70b-4cb4-a475-f90bc12acef4" width="500" /></td>
-  </tr>
-  <tr>
-    <td align="center">Windows</td>
-    <td><b>Format(s):</b> <code>exe</code>, <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target)</td>
-    <td align="center"><img src="https://github.com/EPICLab/synectic/assets/6432572/8921a039-5ea1-4e26-9a3d-73ae262d3e35" width="500" /></td>
-  </tr>
+1. Downloads the <code>dmg</code> release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
+
+2. Locate and open the <code>dmg</code> file. 
+<img src="https://github.com/EPICLab/synectic/assets/6432572/ee6df62d-6d58-46e3-889c-115a5a97b2f6" width="600" />
+
+3. Drag the <code>synectic</code> application into the _Applications_ folder of your system.
+<img src="https://github.com/EPICLab/synectic/assets/6432572/c8cf9d6a-f558-4967-9f7a-3aac58d61cd2" width="600" />
+
+4. Launch the newly installed Synectic application. For instructions on different methods of launching applications in MacOS, see [_Open apps on Mac_](https://support.apple.com/guide/mac-help/open-apps-mchlp1014/mac).
+
+⚠️ **Warning:** By default, MacOS protects users from malware by preventing software from being installed from unknown sources. This generally restricts any software not installed from the `Mac App Store` or `identified developers`. This second category refers to software produced by developers using an [Apple Developer ID certificate](https://developer.apple.com/support/certificates/), and requires purchasing an Apple Developer Program membership. Since this is experimental research software, we are not currently able to purchase and sign MacOS builds for Synectic.
+
+Therefore, the following error message is likely to appear when first launching Synectic:
+
+<img src="https://github.com/EPICLab/synectic/assets/6432572/eb869357-fcba-4c4c-930c-f5a4e4298836" width="375" />
+
+```term
+"synectic" cannot be opened because the developer cannot be verified
+```
+
+To resolve this issue, you will need to do the following:
+
+* Open `Finder` and navigate to the `Applications` folder
+
+* Locate the `synectic` application
+    
+![Screen Shot 2022-02-16 at 11 52 32 AM](https://user-images.githubusercontent.com/6432572/154344911-34fc48c1-2a48-4377-8ec5-d1302a675fe4.png)
+
+* Right-click on the `synectic` application and select `Open`
+    
+![Screen Shot 2022-02-16 at 11 55 02 AM](https://user-images.githubusercontent.com/6432572/154345297-0439363a-0453-4b15-9b9e-df9f3ed71e78.png)
+
+* Select `Open` from the dialog that appears indicating `macOS cannot verify the developer of "synectic". Are you sure you want to open it?`
+    
+![Screen Shot 2022-02-16 at 11 52 43 AM](https://user-images.githubusercontent.com/6432572/154344998-ee984e2e-a95c-483e-b9a8-bdd87442d08f.png) 
+
+* Synectic should now launch, and all subsequent launches should work without any additional warnings
+</details>
+
+<details>
+<summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/linux.svg" width="16" height="16"> Linux</summary>
+
+1. Downloads the <code>deb</code> (Debian-based, e.g. Ubuntu) or <code>rpm</code> (RedHat-based, e.g. Fedora) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
+
+<img src="https://github.com/EPICLab/synectic/assets/6432572/680e3293-c70b-4cb4-a475-f90bc12acef4" width="500" />
+
+⚠️ Depending on the Linux distribution, additional steps may need to be taken in order to install the Synectic package file. For example, on Ubuntu Linux you must right-click on the <code>deb</code> file and select <code>Open with Other Application</code> in order to switch from opening using the <i>Archive Manager</i> to opening using the <i>Software Install</i>.
+</details>
+
+<details>
+<summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/windows.svg" width="16" height="16"> Windows</summary>
+
+1. Downloads the <code>exe</code> or <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
+
+<img src="https://github.com/EPICLab/synectic/assets/6432572/8921a039-5ea1-4e26-9a3d-73ae262d3e35" width="500" />
+
+</details>
+
+<details>
+<summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/code.svg" width="16" height="16"> Source code</summary>
+
+> <img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/solid/circle-info.svg" width="16" /> Instructions for compiling and bundling from source are available in the [README](https://github.com/EPICLab/synectic#install)
+
+1. Downloads the <code>zip</code> or <code>tar.gz</code> files for the latest release from: [EPICLab/synectic](https://github.com/EPICLab/synectic/releases), or alternatively clone this repository:
+   ```bash
+   git clone git@github.com:EPICLab/synectic.git
+   ```
+2. Install [Node.js](https://nodejs.org/en/).
+3. Install [Yarn](https://yarnpkg.com/lang/en/) Package Manager.
+4. Move into the project root directory:
+   ```bash
+   cd synectic
+   ```
+5. Install project dependencies (`npm`/`npx` can also be used, but `yarn` is preferred):
+   ```bash
+   yarn install
+   ```
+6. Build and run Synectic IDE:
+   ```bash
+   yarn start
+   ```
+</details>
+
