@@ -3,7 +3,7 @@ Synectic can be installed from pre-built releases for:
 <details>
 <summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/apple.svg" width="16" height="16"> MacOS</summary>
 
-1. Downloads the <code>dmg</code> release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
+1. Download the <code>dmg</code> release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
 
 2. Locate and open the <code>dmg</code> file. 
 <img src="https://github.com/EPICLab/synectic/assets/6432572/ee6df62d-6d58-46e3-889c-115a5a97b2f6" width="600" />
@@ -47,9 +47,15 @@ To resolve this issue, you will need to do the following:
 
 1. Downloads the <code>deb</code> (Debian-based, e.g. Ubuntu) or <code>rpm</code> (RedHat-based, e.g. Fedora) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
 
-<img src="https://github.com/EPICLab/synectic/assets/6432572/680e3293-c70b-4cb4-a475-f90bc12acef4" width="500" />
+2. Install the <code>deb</code> or <code>rpm</code> package using your distributions preferred method for installing new applications.
+<img src="https://github.com/EPICLab/synectic/assets/6432572/680e3293-c70b-4cb4-a475-f90bc12acef4" width="600" />
 
-⚠️ Depending on the Linux distribution, additional steps may need to be taken in order to install the Synectic package file. For example, on Ubuntu Linux you must right-click on the <code>deb</code> file and select <code>Open with Other Application</code> in order to switch from opening using the <i>Archive Manager</i> to opening using the <i>Software Install</i>.
+⚠️ **Warning:** Some Linux distributions default to opening <code>deb</code> or <code>rpm</code> files with compressed archive tools, such as [File Roller](https://wiki.gnome.org/Apps/FileRoller) on GNOME-based desktops. To get around this issue, follow your Linux distributions documentation for installing these types of application files. As an example, on Ubuntu Linux you can right-click on the <code>deb</code> file and select <code>Open with Other Application</code> in order to switch from opening using the <i>Archive Manager</i> to opening using the <i>Software Install</i> application.
+
+<img src="https://github.com/EPICLab/synectic/assets/6432572/9abd7c32-28fe-4313-9f99-206b07256c4e" width="600" />
+
+3. Launch the newly installed Synectic application.
+
 </details>
 
 <details>
@@ -57,7 +63,11 @@ To resolve this issue, you will need to do the following:
 
 1. Downloads the <code>exe</code> or <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
 
-<img src="https://github.com/EPICLab/synectic/assets/6432572/8921a039-5ea1-4e26-9a3d-73ae262d3e35" width="500" />
+<img src="https://github.com/EPICLab/synectic/assets/6432572/52731922-edd1-4f29-b551-38746f22a64a" width="800" />
+
+2. For installing the <code>nupkg</code> package, refer to [NuGet documentation](https://learn.microsoft.com/en-us/nuget/).
+
+3. Launch the Synectic application by double-clicking on the <code>exe</code> file, or launching the application through the NuGet package manager (if using the <code>nupkg</code> package).
 
 </details>
 
