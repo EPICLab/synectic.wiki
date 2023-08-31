@@ -1,3 +1,5 @@
+⚠️ **Warning:** Synectic requires that a Git client (version 2.5+) be installed and available in order to natively execute git commands such as `git checkout`. Please verify that you have a Git client installed on your system before proceeding with the installation.
+
 Synectic can be installed from pre-built releases for:
 
 <details>
