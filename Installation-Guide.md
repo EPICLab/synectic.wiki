@@ -15,7 +15,7 @@ Synectic can be installed from pre-built releases for:
 
 4. Launch the newly installed Synectic application. For instructions on different methods of launching applications in MacOS, see [_Open apps on Mac_](https://support.apple.com/guide/mac-help/open-apps-mchlp1014/mac).
 
-⚠️ **Warning:** By default, MacOS protects users from malware by preventing software from being installed from unknown sources. This generally restricts any software not installed from the `Mac App Store` or `identified developers`. This second category refers to software produced by developers using an [Apple Developer ID certificate](https://developer.apple.com/support/certificates/), and requires purchasing an Apple Developer Program membership. Since this is experimental research software, we are not currently able to purchase and sign MacOS builds for Synectic.
+⚠️ **Warning:** By default, MacOS protects users from malware by preventing software from being installed from unknown sources. This generally restricts any software not installed from the `Mac App Store` or `identified developers`. This second category refers to software produced by developers using an [Apple Developer ID certificate](https://developer.apple.com/support/certificates/), and requires purchasing an Apple Developer Program membership. Since this is experimental research software, we are not currently able to purchase certificates and sign MacOS builds for Synectic.
 
 Therefore, the following error message is likely to appear when first launching Synectic:
 
@@ -70,6 +70,8 @@ To resolve this issue, you will need to do the following:
 2. For installing the <code>nupkg</code> package, refer to [NuGet documentation](https://learn.microsoft.com/en-us/nuget/).
 
 3. Launch the Synectic application by double-clicking on the <code>exe</code> file, or launching the application through the NuGet package manager (if using the <code>nupkg</code> package).
+
+⚠️ **Warning:** Windows 10 and 11 include two technologies for [Application Control](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/windows-defender-application-control/wdac): **Windows Defender Application Control (WDAC)** and **AppLocker**. By default, these technologies restrict applications that were not signed with a valid [Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) key from executing. Since this is experimental research software, we are not currently able to purchase certificates and sign Windows installers for Synectic.
 
 ⚠️ **Warning:** Running Git 2.35.2 and higher with Synectic on Windows can result in <a href="https://github.com/EPICLab/synectic/issues/1275"><code>fatal: detected dubious ownership in repository</code></a> errors due to [stricter repository ownership checks](https://github.blog/2022-04-18-highlights-from-git-2-36/#stricter-repository-ownership-checks). This security feature of Git can be bypassed by running `git config --global safe.directory '*'` once on your Windows system, but be aware that doing so will disable this security feature globally on your system.
 
