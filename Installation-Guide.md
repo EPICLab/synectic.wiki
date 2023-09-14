@@ -63,13 +63,15 @@ To resolve this issue, you will need to do the following:
 <details>
 <summary><img src="https://github.com/FortAwesome/Font-Awesome/blob/6.x/svgs/brands/windows.svg" width="16" height="16"> Windows</summary>
 
-1. Downloads the <code>exe</code> or <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
+1. Download the <code>exe</code> or <code>nupkg</code> (<a href="https://www.electronforge.io/config/makers/squirrel.windows">Squirrel.Windows</a> target) release from: [https://nomatic.dev/synectic](https://nomatic.dev/synectic)
 
 <img src="https://github.com/EPICLab/synectic/assets/6432572/52731922-edd1-4f29-b551-38746f22a64a" width="800" />
 
 2. For installing the <code>nupkg</code> package, refer to [NuGet documentation](https://learn.microsoft.com/en-us/nuget/).
 
 3. Launch the Synectic application by double-clicking on the <code>exe</code> file, or launching the application through the NuGet package manager (if using the <code>nupkg</code> package).
+
+⚠️ **Warning:** Running Git 2.35.2 and higher with Synectic on Windows can result in <a href="https://github.com/EPICLab/synectic/issues/1275"><code>fatal: detected dubious ownership in repository</code></a> errors due to [stricter repository ownership checks](https://github.blog/2022-04-18-highlights-from-git-2-36/#stricter-repository-ownership-checks). This security feature of Git can be bypassed by running `git config --global safe.directory '*'` once on your Windows system, but be aware that doing so will disable this security feature globally on your system.
 
 </details>
 
